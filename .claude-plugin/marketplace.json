@@ -1,0 +1,11 @@
+{
+  "name": "nm-skills",
+  "owner": { "name": "nm29052" },
+  "plugins": [
+    {
+      "name": "nm-skills",
+      "source": "./",
+      "description": "Bộ skill cá nhân dùng chung cho Claude Code và Codex trên mọi máy"
+    }
+  ]
+}

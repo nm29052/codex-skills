@@ -43,3 +43,17 @@ runs a workspace for AI bots using providers such as Claude, Codex, and Grok.
 Its [bundled skills](openmausbot/skills) expect the OpenMausBot runtime and tools.
 The npm package ships all nine. Install it with
 `npm install -g --ignore-scripts openmausbot@0.1.192`.
+
+## Cài vào Claude Code (mọi máy)
+
+```
+claude plugin marketplace add nm29052/codex-skills
+claude plugin install nm-skills@nm-skills
+```
+
+Cập nhật khi có skill mới trên GitHub:
+
+```
+claude plugin marketplace update nm-skills
+claude plugin update nm-skills@nm-skills
+```
